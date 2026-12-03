@@ -1,0 +1,4 @@
+line_number,name,email,reason
+7,Bad Email Guy,not-an-email,invalid email format
+8,,missing.name@example.com,missing name
+9,No Email,,missing email
