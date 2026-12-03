@@ -1,0 +1,12 @@
+{
+  "students": [
+    {"name": "Aarav", "score": 78},
+    {"name": "Priya", "score": 92},
+    {"name": "Rahul", "score": 65},
+    {"name": "Sneha", "score": 88},
+    {"name": "Karthik", "score": 71},
+    {"name": "Meena", "score": 95},
+    {"name": "Vikram", "score": 58},
+    {"name": "Divya", "score": 84}
+  ]
+}
