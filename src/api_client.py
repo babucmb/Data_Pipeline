@@ -1,4 +1,5 @@
 """HTTP layer: a resilient session (timeouts + retries + backoff) and book parsing."""
+# api client opertions
 from __future__ import annotations
 
 import logging
