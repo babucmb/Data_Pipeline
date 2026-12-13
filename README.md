@@ -1,4 +1,4 @@
-# Data Pipeline: API → SQLite → Analytics
+# Data Pipeline: API → SQLite → Analytics (Project)
 
 A small but production-minded Python project that solves three tasks with **one shared codebase**:
 
